@@ -14,12 +14,17 @@ I build storefronts, restaurant ordering tools and API integrations for U.S. bus
 
 Both are independent demos with fictional orders and simulated payments. Staff views share data across tabs in the same browser. Each repository also includes a separate local Node.js and SQLite API lab with tests for retries and recovery.
 
-## Integrations and data quality
+## Business workflows you can test
 
-- **Order sync.** In a separate local WooCommerce and Tryton CRM test, importing one synthetic order twice produced one $98 opportunity. [Inspect the results](https://github.com/LuisPazDev/portfolio/blob/main/checkout-test.json) or [try the browser simulation](https://luispazdev.github.io/portfolio/lab.html#sync).
-- **Invoice review.** [Replay an invoice](https://luispazdev.github.io/portfolio/#invoices) and approve a revision to see only the difference added to the ledger.
-- **CRM cleanup.** [Review conflicting contact records](https://luispazdev.github.io/portfolio/lab.html#contacts) before an import.
-- **Public data.** [Texas Weather](https://luispazdev.github.io/weatherdashboard/) shows how a responsive dashboard handles missing weather observations.
+| [Invoice approval](https://luispazdev.github.io/portfolio/lab.html#invoices) | [CRM cleanup](https://luispazdev.github.io/portfolio/lab.html#contacts) | [Order recovery](https://luispazdev.github.io/portfolio/lab.html#sync) |
+| --- | --- | --- |
+| [![Sample invoice approval dashboard](ledger.jpg)](https://luispazdev.github.io/portfolio/lab.html#invoices) | [![Contact review dashboard](people.jpg)](https://luispazdev.github.io/portfolio/lab.html#contacts) | [![Order reconciliation dashboard](monitor.jpg)](https://luispazdev.github.io/portfolio/lab.html#sync) |
+| Compare supplier invoices from CSV or Excel and approve a $10 correction. | Review shared phones and similar names. Undo a merge before exporting. | Simulate an outage and replay a delivery without adding a second sale. |
+
+These browser demos use fictional records. In a separate local WooCommerce and Tryton test, two imports of one sample order returned the same $98 opportunity. [Inspect the recorded evidence](https://github.com/LuisPazDev/portfolio/blob/main/checkout-test.json).
+
+[Texas Weather](https://luispazdev.github.io/weatherdashboard/) is a public API dashboard. Compare station readings across four cities and check forecast availability when one feed fails.
+
 
 ## Have a project in mind?
 
