@@ -1,26 +1,26 @@
-# Luis Paz | Web developer in Texas
+# Luis Paz · Independent web developer in Texas
 
-I help online stores and agencies fix checkout problems, connect web apps to CRMs and automate repetitive data checks. I work independently with JavaScript, React and Node.js, including behind-the-scenes development for agency projects.
+I build storefronts, restaurant ordering tools and API integrations for U.S. businesses and agencies. I work directly with owners and can develop under an agency’s brand.
 
-[Explore the live demos](https://luispazdev.github.io/portfolio/) · [Discuss a project on LinkedIn](https://www.linkedin.com/in/luispazdev/)
+[View my portfolio](https://luispazdev.github.io/portfolio/) · [Discuss a project on LinkedIn](https://www.linkedin.com/in/luispazdev/)
 
-## What happens when an order sync runs twice?
+## Try two orders from both sides of the counter
 
-A store should be able to retry a failed sync without giving the sales team a duplicate lead. In a local WooCommerce and Tryton CRM test, I imported the same sample order twice. Both runs returned **one CRM opportunity for $98**, with the same record ID.
-
-[Try the retry demo](https://luispazdev.github.io/portfolio/) · [Inspect the test results](https://github.com/LuisPazDev/portfolio/blob/main/checkout-test.json)
-
-## Selected work
-
-| Demo | What to try |
+| [EasyShoes · Retail](https://luispazdev.github.io/easyshoes-fe/) | [PizzApp · Restaurant](https://luispazdev.github.io/pizzapp/) |
 | --- | --- |
-| [EasyShoes](https://luispazdev.github.io/easyshoes-fe/) | Add two pairs of Motion 01 in size 8. The [pricing API](https://github.com/LuisPazDev/easyshoes-be) recalculates the $196 total. If the numbers disagree, the cart stays intact. |
-| [Invoice review](https://luispazdev.github.io/portfolio/#invoices) | Replay invoice INV-101 and check that the ledger total stays the same. Then approve a revision and see only the difference added. |
-| [PizzApp](https://luispazdev.github.io/pizzapp/) | Schedule a pickup with a fictional name, reload the page and download the receipt from your last order. |
-| [Texas Weather](https://luispazdev.github.io/weatherdashboard/) | Switch cities to compare station readings and hourly forecasts. Look for the estimate label when observations are unavailable. |
+| [![EasyShoes storefront with Motion 01 sneakers](easyshoes.jpg)](https://luispazdev.github.io/easyshoes-fe/) | [![PizzApp ordering page with a pizza and menu](pizzapp.jpg)](https://luispazdev.github.io/pizzapp/) |
+| **What happens after a return?** Browse 36 styles and compare up to three, choose a size and place a demo order. Advance the shipment in Admin, request a return in Orders and check that stock comes back when the return is completed. | **Can a guest follow the kitchen’s progress?** Customize a pizza and choose pickup or delivery. Open Kitchen in another tab and move the ticket to Preparing. Watch the tracker change in the first tab. |
+| [Retail source and tests](https://github.com/LuisPazDev/easyshoes-fe) · [Pricing API](https://github.com/LuisPazDev/easyshoes-be) | [Restaurant source and tests](https://github.com/LuisPazDev/pizzapp) · [Kitchen board](https://luispazdev.github.io/pizzapp/#kitchen) |
 
-The commerce and invoice demos use sample data and process no payments. Texas Weather uses public National Weather Service data.
+Both are independent demos with fictional orders and simulated payments. Staff views share data across tabs in the same browser. Each repository also includes a separate local Node.js and SQLite API lab with tests for retries and recovery.
 
-## Have a workflow that needs fixing?
+## Integrations and data quality
 
-[Message me on LinkedIn](https://www.linkedin.com/in/luispazdev/) with the tools you use, the step that breaks and what should happen instead. A short example with private details removed is enough to start. I can then suggest a first milestone and a way to verify it.
+- **Order sync.** In a separate local WooCommerce and Tryton CRM test, importing one synthetic order twice produced one $98 opportunity. [Inspect the results](https://github.com/LuisPazDev/portfolio/blob/main/checkout-test.json) or [try the browser simulation](https://luispazdev.github.io/portfolio/lab.html#sync).
+- **Invoice review.** [Replay an invoice](https://luispazdev.github.io/portfolio/#invoices) and approve a revision to see only the difference added to the ledger.
+- **CRM cleanup.** [Review conflicting contact records](https://luispazdev.github.io/portfolio/lab.html#contacts) before an import.
+- **Public data.** [Texas Weather](https://luispazdev.github.io/weatherdashboard/) shows how a responsive dashboard handles missing weather observations.
+
+## Have a project in mind?
+
+[Send me a brief on LinkedIn](https://www.linkedin.com/in/luispazdev/) with the tools you use, where the process breaks and what should happen next. Leave out credentials and customer details. I’ll suggest a first milestone and a way to test it.
