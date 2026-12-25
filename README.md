@@ -1,3 +1,5 @@
+<a href="https://luispazdev.github.io/portfolio/"><img src="brand.png" alt="LuisPazDev portfolio" width="290"></a>
+
 # Luis Paz · Independent web developer in Texas
 
 I build storefronts, restaurant ordering tools and API integrations for U.S. businesses and agencies. I work directly with owners and can develop under an agency’s brand.
