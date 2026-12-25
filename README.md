@@ -2,9 +2,17 @@
 
 # Luis Paz · Independent web developer in Texas
 
-I build storefronts, restaurant ordering tools and API integrations for U.S. businesses and agencies. I work directly with owners and can develop under an agency’s brand.
+I build service websites, online stores, CRM tools and API integrations for U.S. businesses and agencies. I work directly with owners and can develop under an agency’s brand.
 
 [View my portfolio](https://luispazdev.github.io/portfolio/) · [Discuss a project on LinkedIn](https://www.linkedin.com/in/luispazdev/)
+
+## From a service request to a warehouse return
+
+- [Lone Star Home Services](https://luispazdev-business.spiritedblackbird32.chatgpt.site/lone-star) — Reserve a visit and find it in FlowDesk. [Case study](https://luispazdev.github.io/portfolio/star.html)
+- [FlowDesk CRM](https://luispazdev-business.spiritedblackbird32.chatgpt.site/flowdesk) — Assign a lead, quote the job and export it. [Case study](https://luispazdev.github.io/portfolio/flow.html)
+- [Commerce Hub](https://luispazdev-business.spiritedblackbird32.chatgpt.site/commerce) — Retry an order and reconcile the invoice. [Case study](https://luispazdev.github.io/portfolio/hub.html)
+
+These independent demos use fictional records. Lone Star and FlowDesk share a temporary workspace in the same browser. Commerce Hub checks the EasyShoes catalog and replays a sample order from a local WooCommerce test. [API guide and tests](https://github.com/LuisPazDev/portfolio/tree/main/business).
 
 ## Try two orders from both sides of the counter
 
