@@ -2,7 +2,7 @@
 
 # Luis Paz · Independent web developer in Texas
 
-I build service websites, online stores, CRM tools and API integrations for U.S. businesses and agencies. I work directly with owners and can develop under an agency’s brand.
+I build service websites, online stores, custom quoting tools, CRM workflows and API integrations for U.S. businesses and agencies. I work directly with owners and can develop under an agency’s brand.
 
 [View my portfolio](https://luispazdev.github.io/portfolio/) · [Discuss a project on LinkedIn](https://www.linkedin.com/in/luispazdev/)
 
@@ -23,6 +23,14 @@ Assign a lead, prepare a quote and schedule a follow-up. Try importing a duplica
 [![Sales pipeline with deals grouped by stage](flow.jpg)](https://luispazdev-business.spiritedblackbird32.chatgpt.site/flowdesk)
 
 [Open demo](https://luispazdev-business.spiritedblackbird32.chatgpt.site/flowdesk) · [Read the case study](https://luispazdev.github.io/portfolio/flow.html)
+
+### [ForgeDesk](https://luispazdev-forgedesk.spiritedblackbird32.chatgpt.site/)
+
+Compare three batch sizes, issue stock by lot and see how actual machine time affects the margin on a sample job.
+
+[![ForgeDesk estimate for 22 maple tags with a volume comparison](forge.jpg)](https://luispazdev-forgedesk.spiritedblackbird32.chatgpt.site/)
+
+[Open demo](https://luispazdev-forgedesk.spiritedblackbird32.chatgpt.site/) · [Read the case study](https://luispazdev.github.io/portfolio/forge.html) · [Source and tests](https://github.com/LuisPazDev/portfolio/tree/main/forgedesk)
 
 ### [Lone Star Home Services](https://luispazdev-business.spiritedblackbird32.chatgpt.site/lone-star)
 
